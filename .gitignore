@@ -1,0 +1,16 @@
+# Windows system files
+[Dd]esktop.ini
+Thumbs.db
+$RECYCLE.BIN/
+
+# Office temporary files
+~$*.xlsx
+~$*.docx
+
+# Environment/temporary files
+.env
+.env.*
+.vscode/
+.gemini/
+.antigravitycli/
+inline_geojson.py
